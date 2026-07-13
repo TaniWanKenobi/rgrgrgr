@@ -27,7 +27,7 @@ s q     qw qw ef qwfe qwfe wf
 ## Demo
 
 - **Simulate it live:** [http://localhost:3000/share/16](http://localhost:3000/share/16), runs the firmware in the Breadboard simulator
-- **View the design:** [https://taniwankenobi.github.io/breadboard-plays/p/16/](https://taniwankenobi.github.io/breadboard-plays/p/16/), a read-only schematic and code snapshot that outlives the simulator
+- **View the design:** [https://taniwankenobi.github.io/breadboard-plays/p/16/](https://taniwankenobi.github.io/breadboard-plays/p/16/)
 
 
 ## Schematic
